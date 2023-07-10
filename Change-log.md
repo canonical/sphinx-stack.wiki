@@ -1,9 +1,7 @@
-# Change log
-
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
-## 2023/07/10
+# 2023/07/10
 
 Summary of relevant changes for the last month:
 
