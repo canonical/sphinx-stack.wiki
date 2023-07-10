@@ -1,1 +1,1 @@
-Welcome to the sphinx-docs-starter-pack wiki!
+See the [change log](https://github.com/canonical/sphinx-docs-starter-pack/wiki/Change-log).
