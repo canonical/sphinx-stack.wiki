@@ -1,6 +1,24 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/08/22
+
+Switched the GitHub documentation checks to use a [reusable workflow](https://github.com/canonical/documentation-workflows).
+
+# 2023/08/21
+
+Pinned the Sphinx version to prevent some current bugs (that will hopefully be resolved soon):
+
+- The notfound extension isn't compatible with the latest Sphinx version 7.2.2: https://github.com/readthedocs/sphinx-notfound-page/issues/219
+- When requiring a Sphinx version <7.2.2, RTD automatically uses 6.2.1, which is not compatible with the current Furo version: https://github.com/pradyunsg/furo/discussions/693
+
+Therefore, we currently pin the Sphinx version to 7.1.2.
+
+# 2023/08/16
+
+Added a GitHub bot that can be used to sync issues from GitHub to Jira.
+See [(Optional) Synchronise GitHub issues to Jira](https://github.com/canonical/sphinx-docs-starter-pack/blob/main/readme.rst#optional-synchronise-github-issues-to-jira) for instructions on how to set it up.
+
 # 2023/07/10
 
 Summary of relevant changes for the last month:
