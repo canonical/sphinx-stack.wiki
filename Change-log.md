@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/08/31
+
+Unpinned the Sphinx version again since the issues (mentioned below, 2023/08/21) are now fixed.
+
 # 2023/08/22
 
 Switched the GitHub documentation checks to use a [reusable workflow](https://github.com/canonical/documentation-workflows).
