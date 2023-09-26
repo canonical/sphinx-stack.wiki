@@ -3,6 +3,10 @@ This change log lists big and relevant changes that every user of the starter pa
 
 # 2023/09/26
 
+Added a `sequential_nav` variable allowing users to control whether the "Next" and "Previous" buttons appear in footer. This can be controlled globally and overridden on a per-page level.
+
+# 2023/09/26
+
 Moved the [Sphinx doctrees](https://www.sphinx-doc.org/en/master/man/sphinx-build.html#cmdoption-sphinx-build-d) out of the build directory and moved the colour definitions to a [separate CSS file](https://github.com/canonical/sphinx-docs-starter-pack/blob/main/.sphinx/_static/furo_colors.css) to reduce the size of the generated documentation. 
 This is mainly relevant when packaging documentation with the product, but it can also reduce loading times for documentation hosted on RTD.
 
