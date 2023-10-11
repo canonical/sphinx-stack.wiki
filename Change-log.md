@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/10/11
+
+Added a `html_title` variable to `custom_conf.py` that can be used to configure or turn off the documentation title that is displayed in the sidebar.
+
 # 2023/09/26
 
 Added a `sequential_nav` variable allowing users to control whether the "Next" and "Previous" buttons appear in footer. This can be controlled globally and overridden on a per-page level.
