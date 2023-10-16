@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/10/13
+
+Added a script `init.sh` and associated instructions to partially automate the initialisation of a documentation repository using the starter pack. Usage of the script is optional; the existing manual instructions for initialising a documentation repository still stand.
+
 # 2023/10/11
 
 Added a `html_title` variable to `custom_conf.py` that can be used to configure or turn off the documentation title that is displayed in the sidebar.
