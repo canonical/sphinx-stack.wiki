@@ -1,6 +1,11 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/10/17
+
+The gh-jira-sync-bot was recently enabled for all Canonical repositories, which means that all repositories will now automatically sync their GitHub issues to Jira with the default configuration (thus to the documentation practice project).
+To prevent this, we have removed the gh-jira-sync-bot from the starter pack, and we'll look into alternatives.
+
 # 2023/10/13
 
 Added a script `init.sh` and associated instructions to partially automate the initialisation of a documentation repository using the starter pack. Usage of the script is optional; the existing manual instructions for initialising a documentation repository still stand.
