@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/12/15
+
+Added a 'make pa11y' Makefile target for running interactive CLI-based accessibility checks based on the [pa11y](https://pa11y.org/) toolset.
+
 # 2023/12/13
 
 The name of the lxd-sphinx-extensions package changed to canonical-sphinx-extensions.
