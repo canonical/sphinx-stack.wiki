@@ -1,6 +1,11 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2023/12/13
+
+The name of the lxd-sphinx-extensions package changed to canonical-sphinx-extensions.
+This shouldn't impact any existing configurations because redirect mechanisms are in place. However, you should update the package name eventually.
+
 # 2023/10/17
 
 The gh-jira-sync-bot was recently enabled for all Canonical repositories, which means that all repositories will now automatically sync their GitHub issues to Jira with the default configuration (thus to the documentation practice project).
