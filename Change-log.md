@@ -1,7 +1,7 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
-# 2024/01/10
+# 2024/01/11
 
 The shared workflow in [canonical/documentation-workflows](https://github.com/canonical/documentation-workflows) now runs the `make pa11y` accessibility check, but the check is optional and doesn't fail the workflow on error because older replicas of the starter pack won't have it available.
 
