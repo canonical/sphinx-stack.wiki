@@ -1,6 +1,23 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2024/01/25
+
+**BREAKING CHANGE:** A dependency management system was added. You can now opt-out of the extensions `myst_parser`, `sphinx_reredirects`, `sphinxext.opengraph`, `sphinx_tabs.tabs`, `canonical.youtube-links`, `canonical.related-links`, `canonical.custom-rst-roles`, `canonical.terminal-output`, `notfound.extension`.
+
+Recommended actions:
+* Move custom required Python modules to the `custom_required_modules` array in the `custom_conf.py` file.
+* Delete the `.sphinx/requirements.txt` file. It will now get generated based on the configuration in `custom_conf.py` with `make install`.
+* Reinstall the local virtual Python environment with `make clean && make install`.
+
+```
+make clean
+git commit .sphinx/requirements.txt
+make install
+```
+
+See [dd0ae84(https://github.com/canonical/sphinx-docs-starter-pack/commit/dd0ae8400b0e9f94f34cefb06bc61b8f766ed3ae) for more details about how the dependency management system works.
+
 # 2024/01/11
 
 The shared workflow in [canonical/documentation-workflows](https://github.com/canonical/documentation-workflows) now runs the `make pa11y` accessibility check, but the check is optional and doesn't fail the workflow on error because older replicas of the starter pack won't have it available.
