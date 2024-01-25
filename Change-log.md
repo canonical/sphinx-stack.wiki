@@ -16,7 +16,7 @@ git commit .sphinx/requirements.txt
 make install
 ```
 
-See [dd0ae84(https://github.com/canonical/sphinx-docs-starter-pack/commit/dd0ae8400b0e9f94f34cefb06bc61b8f766ed3ae) for more details about how the dependency management system works.
+See [dd0ae84](https://github.com/canonical/sphinx-docs-starter-pack/commit/dd0ae8400b0e9f94f34cefb06bc61b8f766ed3ae) for more details about how the dependency management system works.
 
 # 2024/01/11
 
