@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2024/04/15
+
+Added the `watchfiles` module to make `make run` work again after `sphinx autobuild` was updated.
+
 # 2024/01/25
 
 **BREAKING CHANGE:** A dependency management system was added. You can now opt-out of the extensions `myst_parser`, `sphinx_reredirects`, `sphinxext.opengraph`, `sphinx_tabs.tabs`, `canonical.youtube-links`, `canonical.related-links`, `canonical.custom-rst-roles`, `canonical.terminal-output`, `notfound.extension`.
