@@ -1,6 +1,11 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2024/04/18
+
+Added a contributors list to the bottom of each page, that shows the latest GitHub contributors for each file.
+This feature can be turned on/off through the `display_contributors` variable in `custom_conf.py`, and the time frame for committers can be specified through `display_contributors_since`.
+
 # 2024/04/15
 
 Added the `watchfiles` module to make `make run` work again after `sphinx autobuild` was updated.
