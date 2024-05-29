@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2024/05/06
+
+Abstracted the Makefile by introducing a `Makefile.sp` file that contains the actual targets and a `Makefile` that can be easily adapted to, for example, define different target names or add custom functionality.
+
 # 2024/04/18
 
 Added a contributors list to the bottom of each page, that shows the latest GitHub contributors for each file.
