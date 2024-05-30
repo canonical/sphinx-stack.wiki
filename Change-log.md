@@ -3,7 +3,7 @@ This change log lists big and relevant changes that every user of the starter pa
 
 # 2024/05/29
 
-Added Vale functionality to the Makefile. The install target now installs the Vale pip package and the Vale target retrieves Vale configuration files and runs Vale against all MD, RST, and TXT files in the working directory.
+Added Vale functionality to the `Makefile`. The install target now installs the Vale pip package and the `vale` target retrieves Vale configuration files and runs against all `MD`, `RST`, and `TXT` files in the working directory.
 
 # 2024/05/06
 
