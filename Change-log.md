@@ -1,6 +1,10 @@
 For the full change log, see the commits or pull requests.
 This change log lists big and relevant changes that every user of the starter pack should be aware of and that might require an action.
 
+# 2024/07/16
+
+Updated the Vale helper script to correctly fetch the default vocabulary rules which were added to the style guide repository. In combination with an adjustment to the Vale action, this should solve issues with Vale-related errors.
+
 # 2024/05/29
 
 Added Vale functionality to the `Makefile`. The install target now installs the Vale pip package and the `vale` target retrieves Vale configuration files and runs against all `MD`, `RST`, and `TXT` files in the working directory.
